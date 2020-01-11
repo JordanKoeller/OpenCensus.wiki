@@ -9,7 +9,7 @@ I'm trying to plan out exactly what the "grouping" system should look like.
 
 ## How I will achieve these goals
   + State consolidation. I should put the state in a class with helpful functions to "pull out" specific representations of data.
-  + A hierarchical grouping scheme, consisting of groups like:
+  + A hierarchical grouping scheme, consisting of groups like (GROUPS FROM LAMBDA):
     + continents
     + cardinal regions (West Asia, Middle-east, Southeast Asia, etc.)
     + Countries
